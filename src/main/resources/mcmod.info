@@ -1,0 +1,24 @@
+[
+  {
+    "modid": "languageinflectionmixin",
+    "name": "LanguageInflectionMixin",
+    "description": "Adds language inflection support through Mixins.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "authorList": ["kanayaya"],
+    "credits": "",
+    "url": "",
+    "updateUrl": "",
+    "screenshots": [],
+    "logoFile": "",
+    "useDependencyInformation": true,
+    "requiredMods": [
+      "forgelin_continuous",
+      "mixinbooter",
+      "gregtech",
+      "codechickenlib"
+    ],
+    "dependencies": [],
+    "dependants": []
+  }
+]
