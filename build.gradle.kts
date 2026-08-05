@@ -55,6 +55,7 @@ repositories {
 }
 
 dependencies {
+    implementation("org.jetbrains.kotlin:kotlin-stdlib")
     // Vanilla's 1.12.2 narrator JNA is x86-only and crashes on Apple Silicon.
     runtimeOnly("com.cleanroommc:osxnarratorblocker:1.0")
 
@@ -81,9 +82,19 @@ dependencies {
     implementation("gregtech:gregtech:2.8.10-beta:dev") {
         isTransitive = false
     }
+    implementation("gregtech:gregtech:2.8.10-beta:sources") {
+        isTransitive = false
+    }
     implementation("codechicken:codechickenlib:3.2.3.358:dev") {
         isTransitive = false
     }
+    implementation("codechicken:codechickenlib:3.2.3.358:sources") {
+        isTransitive = false
+    }
+    implementation("commons-io:commons-io:2.4")
+    implementation("org.noggit:noggit:0.8")
+    implementation(files("libs/jmorphy2-core-0.2.3.jar"))
+    implementation(files("libs/dawg-0.2.3.jar"))
 }
 
 tasks.processResources {
