@@ -95,6 +95,8 @@ dependencies {
     implementation("org.noggit:noggit:0.8")
     implementation(files("libs/jmorphy2-core-0.2.3.jar"))
     implementation(files("libs/dawg-0.2.3.jar"))
+
+    testImplementation()
 }
 
 tasks.processResources {
